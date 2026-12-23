@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bare Glam | Natural Beauty, Simplified</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#home"><span class="lotus">❀</span><span><strong>Bare Glam</strong><small>Natural Beauty, Simplified</small></span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+  <nav id="navMenu">
+    <a class="active" href="#home">Home</a>
+    <a href="#products">Products⌄</a>
+    <a href="#about">About</a>
+    <a href="#blog">Blog</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="header-icons"><button aria-label="Search">⌕</button><button aria-label="Account">♙</button><button aria-label="Cart">🛒 <span id="cartCount">0</span></button></div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-copy">
+    <span class="eyebrow">🌿 &nbsp; Pure &nbsp; • &nbsp; Natural &nbsp; • &nbsp; You</span>
+    <h1>Bare Glam</h1>
+    <h2>Natural Beauty, Simplified</h2>
+    <p>Discover our premium skincare &amp; beauty products<br class="desktop-only"> for a healthier, more radiant you.</p>
+    <div class="hero-actions"><a class="btn primary" href="#products">Shop Now&nbsp; →</a><a class="btn outline" href="#about">Learn More</a></div>
+  </div>
+  <div class="hero-visual"><img src="images/hero-beauty.jpg" alt="Beauty skincare campaign"></div>
+</section>
+
+<section class="benefits" aria-label="Shopping benefits">
+  <div><span>🌿</span><p><strong>100% Natural</strong><br>Ingredients</p></div>
+  <div><span>♢</span><p><strong>Dermatologically</strong><br>Tested</p></div>
+  <div><span>🚚</span><p><strong>Free Shipping</strong><br>on Orders Above ₹999</p></div>
+  <div><span>♧</span><p><strong>24/7 Customer</strong><br>Support</p></div>
+</section>
+
+<section class="products section" id="products">
+  <div class="section-title"><span></span><h2>Our <em>Bestsellers</em></h2><span></span></div>
+  <div class="product-grid">
+    <article class="product-card">
+      <div class="product-photo"><span class="discount">-20%</span><button class="heart" aria-label="Add face cream to wishlist">♡</button><img src="images/face-cream.jpg" alt="Bare Glam face cream"></div>
+      <div class="product-info"><h3>Face Cream</h3><div class="price">₹799 <del>₹999</del></div><div class="product-bottom"><span class="rating">★★★★★ <small>4.8 (1.2k)</small></span><button class="add-cart">🛒 Add to Cart</button></div></div>
+    </article>
+    <article class="product-card">
+      <div class="product-photo"><span class="discount">-15%</span><button class="heart" aria-label="Add rose serum to wishlist">♡</button><img src="images/rose-serum.jpg" alt="Bare Glam rose serum"></div>
+      <div class="product-info"><h3>Rose Serum</h3><div class="price">₹849 <del>₹999</del></div><div class="product-bottom"><span class="rating">★★★★★ <small>4.7 (980)</small></span><button class="add-cart">🛒 Add to Cart</button></div></div>
+    </article>
+    <article class="product-card">
+      <div class="product-photo"><span class="discount">-25%</span><button class="heart" aria-label="Add lip balm to wishlist">♡</button><img src="images/lip-balm.jpg" alt="Bare Glam lip balm"></div>
+      <div class="product-info"><h3>Lip Balm</h3><div class="price">₹299 <del>₹399</del></div><div class="product-bottom"><span class="rating">★★★★★ <small>4.6 (750)</small></span><button class="add-cart">🛒 Add to Cart</button></div></div>
+    </article>
+    <article class="product-card">
+      <div class="product-photo"><span class="discount">-10%</span><button class="heart" aria-label="Add glow toner to wishlist">♡</button><img src="images/glow-toner.jpg" alt="Bare Glam glow toner"></div>
+      <div class="product-info"><h3>Glow Toner</h3><div class="price">₹649 <del>₹729</del></div><div class="product-bottom"><span class="rating">★★★★★ <small>4.7 (520)</small></span><button class="add-cart">🛒 Add to Cart</button></div></div>
+    </article>
+  </div>
+</section>
+
+<section class="about section" id="about">
+  <div><span class="eyebrow">OUR PHILOSOPHY</span><h2>Beauty that feels<br><em>naturally you.</em></h2></div>
+  <p>At Bare Glam, we believe skincare should be simple, thoughtful and kind to your skin. Explore everyday essentials designed to make your routine feel special.</p>
+</section>
+<section class="newsletter section" id="blog">
+  <h2>A little glow in your inbox</h2><p>Subscribe for skincare tips, new launches and exclusive offers.</p>
+  <form id="subscribeForm"><input type="email" id="subscriberEmail" placeholder="Enter your email address" required><button class="btn primary" type="submit">Subscribe</button></form>
+  <p id="subscribeMessage" class="form-message"></p>
+</section>
+</main>
+<footer id="contact"><a class="brand" href="#home"><span class="lotus">❀</span><span><strong>Bare Glam</strong><small>Natural Beauty, Simplified</small></span></a><p>Questions? <a href="mailto:hello@bareglam.example">hello@bareglam.example</a></p><small>© <span id="year"></span> Bare Glam. Demo portfolio project.</small></footer>
+<script src="script.js"></script>
+</body>
+</html>
